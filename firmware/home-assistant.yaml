@@ -1,0 +1,41 @@
+# Edit these IDs to match your Home Assistant installation.
+substitutions:
+  temperature_entity: sensor.room_temperature
+  humidity_entity: sensor.room_humidity
+  lock_entity: lock.entry_door
+
+api:
+  encryption:
+    key: !secret api_encryption_key
+  reboot_timeout: 0s
+
+button:
+  - platform: restart
+    name: Restart device
+
+sensor:
+  - platform: wifi_signal
+    name: Wi-Fi Signal
+    update_interval: 60s
+  - platform: homeassistant
+    id: room_temperature
+    entity_id: ${temperature_entity}
+    internal: true
+  - platform: homeassistant
+    id: room_humidity
+    entity_id: ${humidity_entity}
+    internal: true
+
+text_sensor:
+  - platform: homeassistant
+    id: entry_lock
+    entity_id: ${lock_entity}
+    internal: true
+
+interval:
+  - interval: 250ms
+    then:
+      - lambda: |-
+          dial.room(api::global_api_server->is_connected(true),
+                    id(room_temperature).state, id(room_humidity).state,
+                    id(entry_lock).state == "unlocked");

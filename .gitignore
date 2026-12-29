@@ -1,0 +1,17 @@
+# Local provisioning, build products and development tools
+**/secrets.yaml
+**/secrets.yml
+**/.esphome/
+**/.pio/
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+**/.env
+**/.env.*
+*.pyc
+*.bin
+*.elf
+*.log
+*.plist
+.DS_Store
+mac/speaker

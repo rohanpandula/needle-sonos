@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Needle. One dial. Two outputs.">
+  <defs>
+    <radialGradient id="glow">
+      <stop stop-color="#cf5f29" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#cf5f29" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2=".6" y2="1">
+      <stop stop-color="#89847a"/><stop offset=".25" stop-color="#4e4d49"/>
+      <stop offset=".6" stop-color="#151618"/><stop offset="1" stop-color="#46433f"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff2d6"/><stop offset="1" stop-color="#f2e1bc"/>
+    </linearGradient>
+    <clipPath id="crop"><rect width="1200" height="360" rx="24"/></clipPath>
+    <path id="rim" d="M-104 0 A104 104 0 0 0 104 0"/>
+  </defs>
+  <g clip-path="url(#crop)">
+    <path fill="#120f0d" d="M0 0H1200V360H0Z"/>
+    <circle cx="936" cy="180" r="302" fill="url(#glow)"/>
+    <g fill="none" stroke="#f89b61" stroke-opacity=".19">
+      <path d="M636 180H1180 M936 4V356 M718 20V340 M1154 20V340" stroke-dasharray="2 7"/>
+      <circle cx="936" cy="180" r="164"/>
+      <circle cx="936" cy="180" r="192" stroke-dasharray="1 7" stroke-width="4"/>
+    </g>
+    <g transform="translate(67 61)">
+      <circle r="14" fill="none" stroke="#fc8453" stroke-width="2"/>
+      <path d="M-9 -2Q0 -13 9 -2" stroke="#fc8453" fill="none" stroke-width="1.5"/>
+      <path d="M0 5L6 -6" stroke="#fc8453" stroke-width="2.4" stroke-linecap="round"/>
+      <circle cy="5" r="2.5" fill="#fc8453"/>
+    </g>
+    <g fill="#fff2d6" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-weight="700">
+      <text x="97" y="72" font-size="32" letter-spacing="-1.2">Needle</text>
+      <text x="52" y="168" font-size="58" letter-spacing="-2.6">One dial.</text>
+      <text x="52" y="236" font-size="58" letter-spacing="-2.6" fill="#ff8956">Two outputs.</text>
+    </g>
+    <path d="M52 280H556" stroke="#573324"/>
+    <g font-family="Menlo,Consolas,monospace" font-size="14" letter-spacing="1.25" fill="#daac8c">
+      <circle cx="59" cy="313" r="4.5" fill="#ff8956"/>
+      <text x="76" y="318">SONOS PLAYBAR</text>
+      <text x="253" y="318">MAC AUDIO</text>
+      <text x="395" y="318">ESPHOME</text>
+    </g>
+    <g transform="translate(936 180) scale(1.07)" font-family="Arial,Helvetica,sans-serif" font-weight="700" text-anchor="middle">
+      <circle r="136" fill="url(#metal)" stroke="#0c0b0a" stroke-width="2"/>
+      <circle r="130" stroke="#111" stroke-width="8" stroke-dasharray="1 2.4" fill="none" opacity=".6"/>
+      <circle r="120" fill="url(#paper)" stroke="#090808" stroke-width="7"/>
+      <path d="M-95.51 -44.06 L-83.05 -35.70" stroke="#221f19" stroke-width="2"/>
+      <text x="-71.42" y="-23.90" font-size="12" fill="#221f19">0</text>
+      <path d="M-92.92 -47.75 L-87.27 -43.63" stroke="#221f19" stroke-width="1"/>
+      <path d="M-90.20 -51.34 L-84.71 -47.00" stroke="#221f19" stroke-width="1"/>
+      <path d="M-87.33 -54.82 L-82.02 -50.27" stroke="#221f19" stroke-width="1"/>
+      <path d="M-84.33 -58.19 L-79.20 -53.43" stroke="#221f19" stroke-width="1"/>
+      <path d="M-81.20 -61.43 L-70.61 -50.81" stroke="#221f19" stroke-width="2"/>
+      <path d="M-77.95 -64.55 L-73.21 -59.40" stroke="#221f19" stroke-width="1"/>
+      <path d="M-74.58 -67.54 L-70.04 -62.21" stroke="#221f19" stroke-width="1"/>
+      <path d="M-71.09 -70.40 L-66.76 -64.89" stroke="#221f19" stroke-width="1"/>
+      <path d="M-67.49 -73.11 L-63.38 -67.44" stroke="#221f19" stroke-width="1"/>
+      <path d="M-63.79 -75.69 L-55.47 -63.21" stroke="#221f19" stroke-width="2"/>
+      <text x="-47.70" y="-47.56" font-size="12" fill="#221f19">20</text>
+      <path d="M-59.99 -78.11 L-56.34 -72.14" stroke="#221f19" stroke-width="1"/>
+      <path d="M-56.10 -80.39 L-52.69 -74.28" stroke="#221f19" stroke-width="1"/>
+      <path d="M-52.12 -82.51 L-48.95 -76.27" stroke="#221f19" stroke-width="1"/>
+      <path d="M-48.07 -84.47 L-45.14 -78.11" stroke="#221f19" stroke-width="1"/>
+      <path d="M-43.93 -86.28 L-38.20 -72.41" stroke="#221f19" stroke-width="2"/>
+      <path d="M-39.74 -87.92 L-37.32 -81.35" stroke="#221f19" stroke-width="1"/>
+      <path d="M-35.48 -89.39 L-33.32 -82.73" stroke="#221f19" stroke-width="1"/>
+      <path d="M-31.16 -90.70 L-29.26 -83.96" stroke="#221f19" stroke-width="1"/>
+      <path d="M-26.80 -91.83 L-25.17 -85.03" stroke="#221f19" stroke-width="1"/>
+      <path d="M-22.40 -92.80 L-19.47 -78.09" stroke="#221f19" stroke-width="2"/>
+      <text x="-16.75" y="-60.35" font-size="12" fill="#221f19">40</text>
+      <path d="M-17.96 -93.59 L-16.87 -86.68" stroke="#221f19" stroke-width="1"/>
+      <path d="M-13.49 -94.21 L-12.67 -87.25" stroke="#221f19" stroke-width="1"/>
+      <path d="M-9.01 -94.65 L-8.46 -87.67" stroke="#221f19" stroke-width="1"/>
+      <path d="M-4.51 -94.91 L-4.23 -87.92" stroke="#221f19" stroke-width="1"/>
+      <path d="M0.00 -95.00 L0.00 -80.00" stroke="#221f19" stroke-width="2"/>
+      <path d="M4.51 -94.91 L4.23 -87.92" stroke="#221f19" stroke-width="1"/>
+      <path d="M9.01 -94.65 L8.46 -87.67" stroke="#221f19" stroke-width="1"/>
+      <path d="M13.49 -94.21 L12.67 -87.25" stroke="#221f19" stroke-width="1"/>
+      <path d="M17.96 -93.59 L16.87 -86.68" stroke="#221f19" stroke-width="1"/>
+      <path d="M22.40 -92.80 L19.47 -78.09" stroke="#221f19" stroke-width="2"/>
+      <text x="16.75" y="-60.35" font-size="12" fill="#221f19">60</text>
+      <path d="M26.80 -91.83 L25.17 -85.03" stroke="#221f19" stroke-width="1"/>
+      <path d="M31.16 -90.70 L29.26 -83.96" stroke="#221f19" stroke-width="1"/>
+      <path d="M35.48 -89.39 L33.32 -82.73" stroke="#221f19" stroke-width="1"/>
+      <path d="M39.74 -87.92 L37.32 -81.35" stroke="#221f19" stroke-width="1"/>
+      <path d="M43.93 -86.28 L38.20 -72.41" stroke="#221f19" stroke-width="2"/>
+      <path d="M48.07 -84.47 L45.14 -78.11" stroke="#221f19" stroke-width="1"/>
+      <path d="M52.12 -82.51 L48.95 -76.27" stroke="#221f19" stroke-width="1"/>
+      <path d="M56.10 -80.39 L52.69 -74.28" stroke="#221f19" stroke-width="1"/>
+      <path d="M59.99 -78.11 L56.34 -72.14" stroke="#221f19" stroke-width="1"/>
+      <path d="M63.79 -75.69 L55.47 -63.21" stroke="#c9401d" stroke-width="2"/>
+      <text x="47.70" y="-47.56" font-size="12" fill="#c9401d">80</text>
+      <path d="M67.49 -73.11 L63.38 -67.44" stroke="#c9401d" stroke-width="1"/>
+      <path d="M71.09 -70.40 L66.76 -64.89" stroke="#c9401d" stroke-width="1"/>
+      <path d="M74.58 -67.54 L70.04 -62.21" stroke="#c9401d" stroke-width="1"/>
+      <path d="M77.95 -64.55 L73.21 -59.40" stroke="#c9401d" stroke-width="1"/>
+      <path d="M81.20 -61.43 L70.61 -50.81" stroke="#c9401d" stroke-width="2"/>
+      <path d="M84.33 -58.19 L79.20 -53.43" stroke="#c9401d" stroke-width="1"/>
+      <path d="M87.33 -54.82 L82.02 -50.27" stroke="#c9401d" stroke-width="1"/>
+      <path d="M90.20 -51.34 L84.71 -47.00" stroke="#c9401d" stroke-width="1"/>
+      <path d="M92.92 -47.75 L87.27 -43.63" stroke="#c9401d" stroke-width="1"/>
+      <path d="M95.51 -44.06 L83.05 -35.70" stroke="#c9401d" stroke-width="2"/>
+      <text x="71.42" y="-23.90" font-size="12" fill="#c9401d">100</text>
+      <path d="M-36 -90L0 20" fill="none" stroke="#c9401d" stroke-width="2.6"/>
+      <circle cy="20" r="9" fill="#221f19"/>
+      <circle cy="20" r="3" fill="#f6eacc"/>
+      <rect x="-29" y="36" width="58" height="31" rx="4" fill="#221f19"/>
+      <text y="60" font-size="25" fill="#f6eacc">34</text>
+      <text font-size="16" letter-spacing="1.5" fill="#221f19"><textPath href="#rim" startOffset="50%">72°  ·  PLAYBAR  ·  48%</textPath></text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="358" rx="23" fill="none" stroke="#714535" stroke-opacity=".65"/>
+</svg>
